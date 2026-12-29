@@ -1,0 +1,13 @@
+num=int(input("eneter any number:"))
+rev=0
+temp=num
+
+while temp>0:
+    r=temp%10
+    rev=rev*10+r
+    temp=temp//10
+    
+if rev==num:
+    print("palandrome")
+else:
+    print("Not palandrome")
